@@ -1,8 +1,9 @@
 ### IntelliJ IDEA ###
+.idea/
+*.iml
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-.kotlin
-.omc
-.idea
-.gitignore
+
+### Claude Code / oh-my-claudecode ###
+.claude/
+.omc/
+CLAUDE.md
