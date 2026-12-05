@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1789196824389,
+  "projectRoot": "C:\\Users\\tncks\\IdeaProjects\\OOPPractice",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "out": {
+      "path": "out",
+      "purpose": "Build output",
+      "fileCount": 0,
+      "lastAccessed": 1789196824296,
+      "keyFiles": []
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 8,
+      "lastAccessed": 1789196824297,
+      "keyFiles": [
+        "Audience.java",
+        "Bag.java",
+        "Invitation.java",
+        "Main.java",
+        "Theater.java"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}
