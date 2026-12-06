@@ -27,7 +27,7 @@ public class Screening {
         return this.sequence == sequence;
     }
 
-    public Movie getMovieFee() {
-        return movie.getfee();
+    public Money getMovieFee() {
+        return movie.getFee();
     }
 }
